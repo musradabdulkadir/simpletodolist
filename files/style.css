@@ -1,0 +1,33 @@
+*{
+    font-family: outfit;
+}
+
+body {
+    background: url(/images/8700.jpg);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.todo-box {
+    background: white;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-text {
+    cursor: pointer;
+    flex: 1;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
